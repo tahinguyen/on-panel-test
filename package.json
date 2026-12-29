@@ -1,0 +1,21 @@
+{
+  "name": "onpanel-practice-test-c",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deals": "tsx src/cli.ts deals",
+    "forecast": "tsx src/cli.ts forecast",
+    "stale": "tsx src/cli.ts stale",
+    "typecheck": "tsc --noEmit",
+    "test:db": "bash scripts/test.sh"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

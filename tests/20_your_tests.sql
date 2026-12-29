@@ -1,0 +1,9 @@
+-- TASK 1: add your tests here.
+-- At minimum, prove these three refusals:
+--   1. A user cannot read another Tenant's deal, its conditions or its notes.
+--   2. A user without can_edit_deals cannot change a deal or add a condition.
+--   3. Nobody can change or delete a note, or write a note as someone else.
+-- Follow the pattern in 10_example_test.sql: BEGIN; test.login(...);
+-- test.check(...); ROLLBACK;
+-- Tip: to test that something is refused, catch the error or check that
+-- nothing changed.

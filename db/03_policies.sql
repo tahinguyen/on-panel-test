@@ -1,0 +1,8 @@
+-- TASK 1: write your row-level security policies here.
+--
+-- Today, any signed-in user can read, change and delete every Tenant's deals,
+-- conditions and notes. Make the database enforce the rules in README.md.
+--
+-- Note that deal_conditions and deal_notes have no tenant_id column.
+-- The helpers public.current_tenant_id() and public.current_user_can_edit()
+-- are in db/01_schema.sql. Use them or write your own.
